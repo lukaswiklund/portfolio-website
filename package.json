@@ -9,6 +9,7 @@
 	"scripts": {
 		"dev": "next dev",
 		"fix": "biome check --write",
+		"types:check": "tsc --noEmit",
 		"build": "next build",
 		"start": "next start",
 		"prepare": "husky"
