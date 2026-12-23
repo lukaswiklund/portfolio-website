@@ -4,6 +4,7 @@ import type { FC } from "react"
 import brfRadar from "./screenshots/brf-radar.png"
 import inlakeInteractive from "./screenshots/inlake-interactive.jpg"
 import nordicNuclearPower from "./screenshots/nordic-nuclear-power.png"
+import superthread from "./screenshots/superthread.png"
 import sverigesEkonomi from "./screenshots/sveriges-ekonomi.png"
 
 const projects = [
@@ -32,6 +33,13 @@ const projects = [
 		screenshot: brfRadar,
 		description:
 			"Goes through a housing cooperative's finances and points out risks and likely fee increases before you buy an apartment.",
+	},
+	{
+		name: "Superthread",
+		link: "https://superthread.lukaswiklund.se/",
+		screenshot: superthread,
+		description:
+			"A free, open source mod for Cities: Skylines that speeds up big cities by using several CPU cores.",
 	},
 ]
 
